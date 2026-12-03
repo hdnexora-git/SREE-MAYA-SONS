@@ -11,7 +11,7 @@
 ## Client decisions
 - Keep all brands: client confirmed they sell them and may use the photos.
 - Rice and crush: All Products only.
-- Sauces: keep 'Photo coming soon' until the client sends a photo.
+- Sauces: client supplied the Ching's Dark Soy Sauce photo; used for the product and the category card.
 
 ## Pending
-Sauces photo. Optional: wide hero photo.
+Optional: wide hero photo.

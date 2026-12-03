@@ -11,8 +11,9 @@ Originals are in `uploads/`. "Reviewed" means inspected, not client-approved.
 | gods-own-walnuts.png | Product pack | Dry Fruits (proposed) | Catalogue, homepage | Yes | Yes (draft) |
 | malas-black-currant-crush.png | Product pack | Unassigned - awaiting client | Catalogue, homepage | Yes | Yes (draft) |
 | india-gate-classic-basmati-rice.png | Product pack | Unassigned - awaiting client | Catalogue, homepage | Yes | Yes (draft) |
+| chings-dark-soy-sauce.png | Product pack | Sauces | Catalogue, homepage | Yes | Yes |
 | eagle-brand-logo.jpg | Logo | Brand | Header, footer | Yes | Yes |
 
 ## Missing
-- Required: Sauces photo. Product photos stand in for the other three categories.
+- Product photos stand in for the four category photos.
 - Optional: hero photo, business photos
