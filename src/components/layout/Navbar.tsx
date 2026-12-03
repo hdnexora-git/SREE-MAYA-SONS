@@ -1,5 +1,5 @@
 import { ChevronDown, Menu, Search, X } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router'
 import { categories } from '../../data/categories'
 import { Button } from '../common/Button'
@@ -21,8 +21,16 @@ const productLinks = [
 export function Navbar() {
   const [menu, setMenu] = useState(false)
   const [drop, setDrop] = useState(false)
+  const header = useRef<HTMLElement>(null)
   const location = useLocation()
   useEffect(() => { setMenu(false); setDrop(false) }, [location])
+
+  useEffect(() => {
+    if (!menu) return
+    const closeOutside = (e: PointerEvent) => { if (!header.current?.contains(e.target as Node)) setMenu(false) }
+    document.addEventListener('pointerdown', closeOutside)
+    return () => document.removeEventListener('pointerdown', closeOutside)
+  }, [menu])
 
   const current = (path: string) => location.pathname === path && !location.hash
   const item = (path: string) => `border-b-2 py-2 transition-colors hover:text-bronze ${current(path) ? 'border-bronze text-bronze' : 'border-transparent'}`
@@ -30,6 +38,7 @@ export function Navbar() {
 
   return (
     <header
+      ref={header}
       className="sticky top-0 z-30 border-b border-navy/10 bg-white"
       onKeyDown={(e) => { if (e.key === 'Escape') { setMenu(false); setDrop(false) } }}
     >
@@ -37,8 +46,8 @@ export function Navbar() {
         <Brand />
         <nav aria-label="Main" className="hidden items-center gap-8 whitespace-nowrap text-sm font-semibold xl:flex">
           <Link to="/" className={item('/')}>Home</Link>
-          <div className="relative" onMouseLeave={() => setDrop(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setDrop(false) }}>
-            <button type="button" aria-expanded={drop} onClick={() => setDrop(!drop)} className="flex cursor-pointer items-center gap-1 py-2 hover:text-bronze">
+          <div className="relative" onPointerEnter={(e) => { if (e.pointerType === 'mouse') setDrop(true) }} onMouseLeave={() => setDrop(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setDrop(false) }}>
+            <button type="button" aria-expanded={drop} onClick={(e) => setDrop((e.nativeEvent as PointerEvent).pointerType === 'mouse' || !drop)} className="flex cursor-pointer items-center gap-1 py-2 hover:text-bronze">
               Products <ChevronDown size={15} aria-hidden />
             </button>
             {drop && (
@@ -50,7 +59,7 @@ export function Navbar() {
           {links.map((l) => <Link key={l.path} to={l.path} className={item(l.path)}>{l.label}</Link>)}
         </nav>
         <div className="flex items-center sm:gap-2">
-          <Link to="/products/" aria-label="Search products" className="grid size-11 place-items-center hover:text-bronze"><Search size={21} aria-hidden /></Link>
+          <Link to="/products/" state={{ search: true }} aria-label="Search products" className="grid size-11 place-items-center hover:text-bronze"><Search size={21} aria-hidden /></Link>
           <Button to={whatsappLink(generalMessage)} variant="bronze" className="hidden whitespace-nowrap md:inline-flex"><WhatsAppIcon /> Order on WhatsApp</Button>
           <button type="button" aria-label={menu ? 'Close menu' : 'Open menu'} aria-expanded={menu} onClick={() => setMenu(!menu)} className="grid size-11 cursor-pointer place-items-center xl:hidden">
             {menu ? <X aria-hidden /> : <Menu aria-hidden />}

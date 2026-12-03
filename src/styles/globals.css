@@ -12,13 +12,14 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html.smooth { scroll-behavior: smooth; }
+  html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   body { background: var(--color-warm); color: var(--color-navy); font-family: var(--font-sans); }
   h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; text-wrap: balance; }
   section[id] { scroll-margin-top: 6rem; }
   :focus-visible { outline: 3px solid var(--color-bronze); outline-offset: 3px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html.smooth { scroll-behavior: auto; }
   * { transition: none !important; }
 }

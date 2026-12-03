@@ -5,7 +5,8 @@
 - Stages 2-4: draft design and homepage built, client replied "yes" (taken as design approval).
 - Stage 5: search, filter, sorting, quick view built; approved. No individual product pages (not enough product details).
 - Stage 6: WhatsApp buttons added (8838358916, country code 91 assumed). Catalogue enquiry section built; approved.
-- Stages 7-10: not started.
+- Stage 7: interactions and responsive fixes built; tested in Chrome and Edge at 7 screen sizes, 320-1920 px. Awaiting approval. Not tested: Safari, Firefox, real phones.
+- Stages 8-10: not started.
 
 ## Client decisions
 - Keep all brands: client confirmed they sell them and may use the photos.

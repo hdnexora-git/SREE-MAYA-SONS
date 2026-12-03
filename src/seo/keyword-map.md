@@ -1,0 +1,14 @@
+# Keyword map
+
+Search volumes and difficulty are not listed because they have not been measured.
+
+| Keyword | Target page | Search intent | Page section |
+|---|---|---|---|
+| Dry Fruits in Coimbatore | /dry-fruits/ | Buy or find a local shop | Title, intro |
+| Wholesale Dry Fruits Coimbatore | /dry-fruits/ | Bulk buying | Title, intro |
+| Spices Supplier in Coimbatore | /spices/ | Find a supplier | Title, intro |
+| Wholesale Spices | /spices/ | Bulk buying | Description, intro |
+| Sauces Supplier | /sauces/ | Find a supplier | Description, intro |
+| Corn Flour Supplier | /corn-flour/ | Find a supplier | Title, intro |
+| Dry Fruits and Spices Wholesale | / | Bulk buying | Title, hero, wholesale section |
+| Sree Maya & Sons | /, /contact/ | Find this business | Title, contact section |
