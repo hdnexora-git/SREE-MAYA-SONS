@@ -6,8 +6,20 @@ const points = [[BadgeCheck, 'Quality Products'], [Package, 'Hygienic Packaging'
 
 export function HeroSection() {
   return (
-    <section className="bg-navy text-white">
-      <Container className="py-14 text-center lg:py-20">
+    <section className="relative isolate overflow-hidden bg-navy text-white">
+      <img
+        src="/images/hero/hero-background-1056.webp"
+        srcSet="/images/hero/hero-background-640.webp 640w, /images/hero/hero-background-1056.webp 1056w"
+        sizes="100vw"
+        width={1056}
+        height={503}
+        alt=""
+        fetchPriority="high"
+        className="absolute inset-0 -z-10 size-full object-cover object-center"
+      />
+      {/* Darkens the photo on small screens, where the text sits over the food. */}
+      <div aria-hidden className="absolute inset-0 -z-10 bg-navy/60 lg:bg-navy/20" />
+      <Container className="py-16 text-center [text-shadow:0_1px_10px_rgb(3_26_49/0.9)] lg:py-24 [&_a]:[text-shadow:none]">
         <div className="mx-auto max-w-3xl">
           <p className="font-semibold text-gold">Wholesale &amp; Retail in Coimbatore</p>
           <h1 className="mt-3 text-4xl leading-tight sm:text-5xl xl:text-6xl">Premium Dry Fruits, Spices, Sauces &amp; Corn Flour</h1>
