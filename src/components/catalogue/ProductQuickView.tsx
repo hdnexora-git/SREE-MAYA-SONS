@@ -1,6 +1,6 @@
 import { X } from 'lucide-react'
-import { useEffect, useRef } from 'react'
-import { categories } from '../../data/categories'
+import { useEffect, useRef, useState } from 'react'
+import { groupName } from '../../data/categories'
 import { productMessage, whatsappLink } from '../../lib/whatsapp'
 import type { Product } from '../../types/product'
 import { Button } from '../common/Button'
@@ -18,7 +18,9 @@ export function ProductQuickView({ product, onClose }: { product: Product; onClo
       opener?.focus({ preventScroll: true })
     }
   }, [])
-  const category = categories.find((c) => c.slug === product.category)?.name
+  const category = groupName(product)
+  const photos = [product.image, ...(product.moreImages ?? [])]
+  const [photo, setPhoto] = useState(product.image)
   const details = [
     ['Net quantity', product.netQuantity],
     ['Variants', product.variants?.join(', ')],
@@ -35,7 +37,18 @@ export function ProductQuickView({ product, onClose }: { product: Product; onClo
     >
       <div className="relative grid gap-6 p-6 sm:grid-cols-2 sm:p-8">
         <button type="button" onClick={onClose} aria-label="Close" className="absolute right-3 top-3 z-10 grid size-11 cursor-pointer place-items-center rounded-full bg-white hover:bg-cream"><X aria-hidden /></button>
-        <ProductImage image={product.image} alt={product.name} className="aspect-square w-full" />
+        <div>
+          <ProductImage image={photo} alt={product.name} className="aspect-square w-full" />
+          {photos.length > 1 && (
+            <div className="mt-3 flex justify-center gap-2">
+              {photos.map((p, i) => (
+                <button key={p} type="button" onClick={() => setPhoto(p)} aria-label={`Photo ${i + 1} of ${photos.length}`} aria-pressed={p === photo} className={`size-16 cursor-pointer overflow-hidden rounded-lg border-2 ${p === photo ? 'border-bronze' : 'border-navy/10'}`}>
+                  <ProductImage image={p} alt="" className="size-full" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
         <div className="flex flex-col items-start justify-center gap-3">
           {category && <p className="text-sm font-semibold text-bronze">{category}</p>}
           <h2 className="text-2xl sm:text-3xl">{product.name}</h2>

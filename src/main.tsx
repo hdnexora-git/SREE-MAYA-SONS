@@ -14,5 +14,5 @@ const app = (
 )
 
 // Reuse the HTML written by the build only when it belongs to this exact address.
-if (root.dataset.path === location.pathname && !location.hash) hydrateRoot(root, app)
+if (root.dataset.path === location.pathname && !location.hash && !location.search) hydrateRoot(root, app)
 else createRoot(root).render(app)

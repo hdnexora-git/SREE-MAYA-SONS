@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { categories } from '../../data/categories'
+import { groupName } from '../../data/categories'
 import type { Product } from '../../types/product'
 import { productMessage, whatsappLink } from '../../lib/whatsapp'
 import { WhatsAppIcon } from '../whatsapp/WhatsAppIcon'
@@ -12,7 +12,7 @@ export function ProductGrid({ products }: { products: Product[] }) {
     <>
     <ul className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
       {products.map((p) => {
-        const category = categories.find((c) => c.slug === p.category)?.name
+        const category = groupName(p)
         return (
           <li key={p.slug} className="flex flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white">
             <ProductImage image={p.image} alt={p.name} className="aspect-square w-full p-3" />

@@ -6,11 +6,15 @@
 - Stage 5: search, filter, sorting, quick view built; approved. No individual product pages (not enough product details).
 - Stage 6: WhatsApp buttons added (8838358916, country code 91 assumed). Catalogue enquiry section built; approved.
 - Stage 7: interactions and responsive fixes built; tested in Chrome and Edge at 7 screen sizes, 320-1920 px. Awaiting approval. Not tested: Safari, Firefox, real phones.
-- Stages 8-10: not started.
+- Stage 8: SEO built (page titles, descriptions, full HTML for each page, robots.txt). Sitemap and canonical links wait for the domain.
+- 2026-12-04: 84 products from uploads/ added (one per photo). Products page has 7 category buttons (Nuts & Dates, Saffron, Spices, Sauces Juices & Syrups, Creams, Rice & Flour, Eagle Brand) that work with search and sort. Menu, footer, homepage and the 4 old category pages are unchanged in design; the old pages now list the matching products. Tested in Chrome and Edge.
+- Deployed once to Vercel (sree-maya-sons-rho.vercel.app) before the 82 products were added.
+- Stages 9-10: not finished.
 
 ## Client decisions
 - Keep all brands: client confirmed they sell them and may use the photos.
-- Rice and crush: All Products only.
+- Eagle Brand Corn Starch goes in Eagle Brand (client choice).
+- 7 categories on the Products page only; menu, footer and homepage keep the old 4 (client choice).
 - Sauces: client supplied the Ching's Dark Soy Sauce photo; used for the product and the category card.
 
 ## Pending

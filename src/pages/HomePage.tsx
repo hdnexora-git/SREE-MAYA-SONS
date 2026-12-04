@@ -1,4 +1,5 @@
 import { ProductGrid } from '../components/catalogue/ProductGrid'
+import { Button } from '../components/common/Button'
 import { Container } from '../components/common/Container'
 import { SectionHeading } from '../components/common/SectionHeading'
 import { AboutSection } from '../components/sections/AboutSection'
@@ -11,6 +12,9 @@ import { WholesaleSection } from '../components/sections/WholesaleSection'
 import { WhyChooseUs } from '../components/sections/WhyChooseUs'
 import { products } from '../data/products'
 
+const featured = ['gods-own-walnuts', 'siddhi-saffron', 'everest-chicken-masala', 'knorr-aromat-seasoning-powder', 'chings-dark-soy-sauce', 'eagle-brand-corn-starch', 'india-gate-classic-basmati-rice', 'malas-black-currant-crush']
+  .map((slug) => products.find((p) => p.slug === slug)!)
+
 export function HomePage() {
   return (
     <>
@@ -20,7 +24,8 @@ export function HomePage() {
       <section className="bg-cream py-16">
         <Container>
           <SectionHeading>Our Products</SectionHeading>
-          <div className="mt-10"><ProductGrid products={products} /></div>
+          <div className="mt-10"><ProductGrid products={featured} /></div>
+          <div className="mt-8 text-center"><Button to="/products/" variant="bronze">View All Products</Button></div>
         </Container>
       </section>
       <WhyChooseUs />

@@ -1,5 +1,14 @@
 export type CategorySlug = 'dry-fruits' | 'spices' | 'sauces' | 'corn-flour'
 
+export type ProductGroupSlug = 'nuts-dates' | 'saffron' | 'spices' | 'sauces-juices-syrups' | 'creams' | 'rice-flour' | 'eagle-brand'
+
+/** The 7 categories shown as buttons on the Products page. */
+export interface ProductGroup {
+  slug: ProductGroupSlug
+  name: string
+}
+
+/** The 4 categories in the menu, footer and homepage, each with its own page. */
 export interface Category {
   slug: CategorySlug
   name: string
@@ -8,4 +17,8 @@ export interface Category {
   intro: string
   /** Left out until a photo is supplied. */
   image?: string
+  /** Product categories shown on this page. */
+  groups?: ProductGroupSlug[]
+  /** Single products shown on this page. */
+  products?: string[]
 }
