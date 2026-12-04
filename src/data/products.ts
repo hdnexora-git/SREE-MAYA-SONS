@@ -9,7 +9,6 @@ export const products: Product[] = [
   { slug: 'mas-badam-drink-mix-jar', name: 'Mās Badam Drink Mix, Jar', group: 'creams', image: 'mas-badam-drink-mix-jar' },
   { slug: 'nestle-milkmaid', name: 'Nestlé Milkmaid', group: 'creams', image: 'nestle-milkmaid' },
   { slug: 'cat-brand-vanilla-powder-flavour', name: 'Cat Brand Vanilla Powder Flavour', group: 'creams', image: 'cat-brand-vanilla-powder-flavour', netQuantity: '500 g' },
-  { slug: 'cec-vanilla-powder-flavour', name: 'CEC Vanilla Powder Flavour TC 0720', group: 'creams', image: 'cec-vanilla-powder-flavour', netQuantity: '500 g' },
   { slug: 'eagle-brand-corn-starch', name: 'Eagle Brand Corn Starch', group: 'eagle-brand', image: 'eagle-brand-corn-starch', netQuantity: '200 g' },
   { slug: 'eagle-brand-corn-flour', name: 'Eagle Brand Corn Flour', group: 'eagle-brand', image: 'eagle-brand-corn-flour', netQuantity: '100 g' },
   { slug: 'eagle-brand-rb-soda', name: 'Eagle Brand RB Soda', group: 'eagle-brand', image: 'eagle-brand-rb-soda', netQuantity: '100 g' },

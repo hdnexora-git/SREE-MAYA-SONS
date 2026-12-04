@@ -11,7 +11,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Creams/Sky Blue Badam Drink Mix Jar.png | Mās Badam Drink Mix, Jar | creams | Yes | Yes |
 | Creams/Nestlé Milkmaid Condensed Milk Can.png | Nestlé Milkmaid | creams | Yes | Yes |
 | Creams/Sky Blue Natural Choice Banner (1).png | Cat Brand Vanilla Powder Flavour | creams | Yes | Yes |
-| Creams/Vanilla Powder Flavour Packaging Box.png | CEC Vanilla Powder Flavour TC 0720 | creams | Yes | Yes |
+| Creams/Vanilla Powder Flavour Packaging Box.png | Removed by client (back of the vanilla pack) | - | Yes | No |
 | Eagle Brand/WhatsApp Image 2026-12-01 at 13.19.13.jpeg | Eagle Brand Corn Starch | eagle-brand | Yes | Yes |
 | Eagle Brand/file_00000000fb3c8210a7081a0d62c189e3.png | Eagle Brand Corn Flour | eagle-brand | Yes | Yes |
 | Eagle Brand/file_0000000008bc82109985620a5a1e6ced.png | Eagle Brand RB Soda | eagle-brand | Yes | Yes |
@@ -95,5 +95,5 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | docs/reference/design-concept-04.png | Design reference | - | Yes | - |
 
 ## Notes
-- 86 photos, 84 products: one product for each photo. Two photos are exact copies ("- Copy" files) and are not used.
+- 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
