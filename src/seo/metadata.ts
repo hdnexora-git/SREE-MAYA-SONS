@@ -33,9 +33,9 @@ export const pages: Record<string, PageMeta> = {
     title: 'Sauces, Wholesale & Retail in Coimbatore | Sree Maya & Sons',
     description: 'Looking for a sauces supplier in Coimbatore? Call Sree Maya & Sons to ask about sauces for your home, shop or restaurant.',
   },
-  '/corn-flour/': {
-    title: 'Corn Flour Supplier in Coimbatore | Sree Maya & Sons',
-    description: 'Eagle Brand corn starch for soups, gravies, sauces and baking. Wholesale and retail enquiries at Sree Maya & Sons, Coimbatore.',
+  '/eagle-brand/': {
+    title: 'Eagle Brand Corn Starch & Corn Flour | Sree Maya & Sons, Coimbatore',
+    description: 'Eagle Brand corn starch, corn flour, RB soda and flour & spice mix from Sree Maya & Sons, Coimbatore. Wholesale and retail enquiries.',
   },
   '/contact/': {
     title: `Contact Us | ${at}`,

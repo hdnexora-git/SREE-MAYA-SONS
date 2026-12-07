@@ -1,4 +1,8 @@
 {
   "framework": "vite",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/corn-flour", "destination": "/eagle-brand/", "permanent": true },
+    { "source": "/corn-flour/", "destination": "/eagle-brand/", "permanent": true }
+  ]
 }

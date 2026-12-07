@@ -1,4 +1,4 @@
-export type CategorySlug = 'dry-fruits' | 'spices' | 'sauces' | 'corn-flour'
+export type CategorySlug = 'dry-fruits' | 'spices' | 'sauces' | 'eagle-brand'
 
 export type ProductGroupSlug = 'nuts-dates' | 'saffron' | 'spices' | 'sauces-juices-syrups' | 'creams' | 'rice-flour' | 'eagle-brand'
 
