@@ -23,7 +23,7 @@ export function HomePage() {
       <WholesaleSection />
       <section className="bg-cream py-16">
         <Container>
-          <SectionHeading>Our Products</SectionHeading>
+          <SectionHeading>Our Products &amp; Brands</SectionHeading>
           <div className="mt-10"><ProductGrid products={featured} /></div>
           <div className="mt-8 text-center"><Button to="/products/" variant="bronze">View All Products</Button></div>
         </Container>
