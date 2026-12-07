@@ -10,7 +10,7 @@ export function CategorySection() {
     <section className="bg-cream py-16">
       <Container>
         <SectionHeading>Explore Our Product Collection</SectionHeading>
-        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {categories.map((c) => (
             <li key={c.slug}>
               <Link to={`/${c.slug}/`} className="group flex h-full flex-col overflow-hidden rounded-2xl bg-navy text-white transition-shadow hover:shadow-xl">

@@ -9,6 +9,7 @@ Search volumes and difficulty are not listed because they have not been measured
 | Spices Supplier in Coimbatore | /spices/ | Find a supplier | Title, intro |
 | Wholesale Spices | /spices/ | Bulk buying | Description, intro |
 | Sauces Supplier | /sauces/ | Find a supplier | Description, intro |
+| Basmati Rice Coimbatore | /rice/ | Buy or find a supplier | Title, intro |
 | Corn Flour Supplier | /eagle-brand/ | Find a supplier | Title, intro |
 | Eagle Brand | /eagle-brand/ | Find this brand | Title, intro |
 | Dry Fruits and Spices Wholesale | / | Bulk buying | Title, hero, wholesale section |
