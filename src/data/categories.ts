@@ -15,7 +15,7 @@ export const groupName = (p: Product) => productGroups.find((g) => g.slug === p.
 
 export const categories: Category[] = [
   { slug: 'dry-fruits', name: 'Dry Fruits', description: 'Dry fruits and nuts for home and business.', intro: 'Looking for dry fruits in Coimbatore? Enquire for your home, or ask about wholesale dry fruits for your shop or restaurant.', image: 'gods-own-walnuts', groups: ['nuts-dates'] },
-  { slug: 'spices', name: 'Spices', description: 'Spices, masalas and seasonings for daily cooking.', intro: 'A range of spices, masalas and seasonings from a wholesale and retail spices supplier in Coimbatore. Ask us about quantities for your kitchen or business.', image: 'siddhi-saffron', groups: ['spices', 'saffron'] },
+  { slug: 'spices', name: 'Spices', description: 'Spices, masalas and seasonings for daily cooking.', intro: 'A range of spices, masalas and seasonings from a wholesale and retail spices supplier in Coimbatore. Ask us about quantities for your kitchen or business.', image: 'everest-chicken-masala', groups: ['spices'] },
   { slug: 'sauces', name: 'Sauces', description: 'Sauces for home and business kitchens.', intro: 'We take sauces enquiries from homes, shops and restaurants in Coimbatore.', image: 'chings-dark-soy-sauce', groups: ['sauces-juices-syrups'] },
   { slug: 'corn-flour', name: 'Corn Flour', description: 'For soups, gravies, sauces and baking.', intro: 'Corn flour for soups, gravies, sauces and baking. Contact our Coimbatore store for retail packs or bulk supply.', image: 'eagle-brand-corn-starch', products: ['eagle-brand-corn-starch', 'eagle-brand-corn-flour'] },
 ]

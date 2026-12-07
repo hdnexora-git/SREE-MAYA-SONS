@@ -13,7 +13,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Creams/Sky Blue Natural Choice Banner (1).png | Cat Brand Vanilla Powder Flavour | creams | Yes | Yes |
 | Creams/Vanilla Powder Flavour Packaging Box.png | Removed by client (back of the vanilla pack) | - | Yes | No |
 | Eagle Brand/WhatsApp Image 2026-12-01 at 13.19.13.jpeg | Eagle Brand Corn Starch | eagle-brand | Yes | Yes |
-| Eagle Brand/file_00000000fb3c8210a7081a0d62c189e3.png | Eagle Brand Corn Flour | eagle-brand | Yes | Yes |
+| Eagle Brand/file_00000000fb3c8210a7081a0d62c189e3.png | Eagle Brand Corn Flour (original photo, replaced on the website) | eagle-brand | Yes | No |
 | Eagle Brand/file_0000000008bc82109985620a5a1e6ced.png | Eagle Brand RB Soda | eagle-brand | Yes | Yes |
 | Eagle Brand/file_00000000e90c821092ec2d8198f0731d.png | Eagle Flour & Spice Mix, Wholesale Pack | eagle-brand | Yes | Yes |
 | Nuts & dates/God’s Own Organic Walnuts.png | God's Own Walnuts, Extra Light Halves | nuts-dates | Yes | Yes |
@@ -93,6 +93,8 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Spices/file_0000000072b882108f58aea4564f6bff - Copy.png | Exact copy of another photo, not used | - | Yes | No |
 | eagle-brand-logo (brand) | Logo | Brand | Yes | Yes |
 | docs/reference/design-concept-04.png | Design reference | - | Yes | - |
+
+| Eagle Brand/corn-flour-100g-edited-from-corn-starch-design.png | Eagle Brand Corn Flour: Corn Starch pack design with CORN FLOUR and 100G, made at the client's request | eagle-brand | Yes | Yes |
 
 ## Notes
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.

@@ -27,7 +27,7 @@ export const pages: Record<string, PageMeta> = {
   },
   '/spices/': {
     title: 'Spices Supplier in Coimbatore | Sree Maya & Sons',
-    description: 'Saffron, masalas and seasonings from Sree Maya & Sons, a wholesale and retail spices supplier in Coimbatore, Tamil Nadu.',
+    description: 'Masalas, chilli powder and seasonings from Sree Maya & Sons, a wholesale and retail spices supplier in Coimbatore, Tamil Nadu.',
   },
   '/sauces/': {
     title: 'Sauces, Wholesale & Retail in Coimbatore | Sree Maya & Sons',
