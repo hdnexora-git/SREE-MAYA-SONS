@@ -95,6 +95,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | docs/reference/design-concept-04.png | Design reference | - | Yes | - |
 
 | Eagle Brand/corn-flour-100g-edited-from-corn-starch-design.png | Eagle Brand Corn Flour: Corn Starch pack design with CORN FLOUR and 100G, made at the client's request | eagle-brand | Yes | Yes |
+| Spices/everest-spices-range-group.png | Everest spice range group photo: homepage 'Our Products & Brands', Everest Chicken Masala card only | spices | Yes | Yes |
 
 ## Notes
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
