@@ -15,8 +15,6 @@ import { products } from '../data/products'
 // Homepage order: dry fruits, spices, sauces, crushes, rice, then Eagle Brand.
 const featured = ['gods-own-walnuts', 'siddhi-saffron', 'everest-chicken-masala', 'knorr-aromat-seasoning-powder', 'chings-dark-soy-sauce', 'malas-black-currant-crush', 'india-gate-classic-basmati-rice', 'eagle-brand-corn-starch']
   .map((slug) => products.find((p) => p.slug === slug)!)
-  // On the homepage, the Everest card shows the client's photo of the Everest spice range.
-  .map((p) => (p.slug === 'everest-chicken-masala' ? { ...p, image: 'everest-spices-range' } : p))
 
 export function HomePage() {
   return (
