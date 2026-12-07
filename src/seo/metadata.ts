@@ -18,7 +18,7 @@ export const pages: Record<string, PageMeta> = {
     description: 'Sree Maya & Sons supplies dry fruits, spices, sauces and corn flour to homes and businesses from Rangai Gounder Street, Coimbatore.',
   },
   '/products/': {
-    title: `Our Products | ${at}`,
+    title: `Our Products & Brands | ${at}`,
     description: 'Browse dry fruits, spices, corn flour and other food products from Sree Maya & Sons, Coimbatore. Search and enquire on WhatsApp.',
   },
   '/dry-fruits/': {
