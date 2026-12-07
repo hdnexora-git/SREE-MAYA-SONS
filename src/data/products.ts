@@ -71,7 +71,7 @@ export const products: Product[] = [
   { slug: 'malas-black-currant-crush', name: 'Mala\'s Black Currant Crush', group: 'sauces-juices-syrups', image: 'malas-black-currant-crush', netQuantity: '750 ml' },
   { slug: 'malas-guava-crush', name: 'Mala\'s Guava Crush', group: 'sauces-juices-syrups', image: 'malas-guava-crush' },
   { slug: 'malas-butterscotch-crush', name: 'Mala\'s Butterscotch Crush', group: 'sauces-juices-syrups', image: 'malas-butterscotch-crush' },
-  { slug: 'malas-kiwi-crush', name: 'Mala\'s Kiwi Crush', group: 'sauces-juices-syrups', image: 'malas-kiwi-crush' },
+  { slug: 'malas-kiwi-crush', name: 'Mala\'s Kiwi Crush', group: 'sauces-juices-syrups', image: 'malas-kiwi-crush', description: 'Pulpy kiwi crush.', netQuantity: '750 ml' },
   { slug: 'malas-pineapple-crush', name: 'Mala\'s Pineapple Crush', group: 'sauces-juices-syrups', image: 'malas-pineapple-crush' },
   { slug: 'malas-blueberry-crush', name: 'Mala\'s Blueberry Crush', group: 'sauces-juices-syrups', image: 'malas-blueberry-crush' },
   { slug: 'malas-green-apple-crush', name: 'Mala\'s Green Apple Crush', group: 'sauces-juices-syrups', image: 'malas-green-apple-crush' },
