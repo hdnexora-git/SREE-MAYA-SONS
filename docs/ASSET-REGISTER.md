@@ -98,6 +98,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Spices/everest-spices-range-group.png | Everest spice range group photo: homepage 'Explore Our Product Collection', Spices category card | spices | Yes | Yes |
 | Nuts & dates/nuts-dates-range-group.png | Nuts & dates group photo: homepage 'Explore Our Product Collection', Dry Fruits category card | nuts-dates | Yes | Yes |
 | Sauces/sauces-juices-range-group.png | Sauces and juices group photo: homepage 'Explore Our Product Collection', Sauces & Juices category card | sauces-juices-syrups | Yes | Yes |
+| Rice & Flour/rice-range-group.png | India Gate rice group photo: homepage 'Explore Our Product Collection', Rice category card | rice-flour | Yes | Yes |
 
 ## Notes
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
