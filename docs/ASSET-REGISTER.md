@@ -113,12 +113,12 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Beverages & Oils/IMG_1987.PNG | Bero's Filtered Mustard Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1984.PNG | Bero's Groundnut Oil, Filtered Salad Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1978.PNG | Bero's Synthetic Vinegar | beverages-oils | Yes | Yes |
-| Beverages & Oils/IMG_1986.PNG | Extra photo of beros-synthetic-vinegar (Bero's Synthetic Vinegar, smaller bottle) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1986.PNG | Bero's Synthetic Vinegar, smaller bottle (own product card) | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1990.PNG | Exact copy of IMG_1978.PNG, not used | - | Yes | No |
 | Beverages & Oils/IMG_1988.PNG | Aroma Jazz Apple Cider Vinegar | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1985.PNG | Bero's Synthetic Rose Water | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1979.PNG | Marthandam Co-operative Multi Floral Honey | beverages-oils | Yes | Yes |
-| Beverages & Oils/IMG_1980.PNG | Extra photo of marthandam-multi-floral-honey (Marthandam honey, box) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1980.PNG | Marthandam honey, box (own product card) | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1981.PNG | Habit Black Olives, Sliced | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_2016.PNG | Habit Green Olives, Sliced | beverages-oils | Yes | Yes |
 | Chocolate/IMG_1971.PNG | Morde Dark Compound Bar (CO D15) | chocolate | Yes | Yes |
@@ -152,7 +152,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Eagle Brand/IMG_1923.PNG | Eagle Brand Seeds | eagle-brand | Yes | Yes |
 | Eagle Brand/IMG_1924.PNG | Eagle Brand White Chocolate Chips | eagle-brand | Yes | Yes |
 | Eagle Brand/IMG_1925.PNG | Eagle Brand Dark Chocolate Chips | eagle-brand | Yes | Yes |
-| Rice & Flour/IMG_1839.PNG | Extra photo of india-gate-dubar-basmati-rice (India Gate Dubar Basmati Rice, bag) | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1839.PNG | India Gate Dubar Basmati Rice, bag (own product card) | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1842.PNG | India Gate Feast Rozzana Basmati Rice, 20 kg Bag | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1841.PNG | India Gate Super Basmati Rice, 22 kg Bag | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1856.PNG | India Gate Dubar Basmati Rice, 20 kg Bag | rice-flour | Yes | Yes |
@@ -160,7 +160,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Rice & Flour/IMG_1844.PNG | India Gate Jeera Rice | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1837.PNG | Unity Biryani Basmati Rice | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1838.PNG | Akshita Basmati Rice | rice-flour | Yes | Yes |
-| Rice & Flour/IMG_1843.PNG | Extra photo of akshita-basmati-rice (Akshita Basmati Rice, second bag) | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1843.PNG | Akshita Basmati Rice, second bag (own product card) | rice-flour | Yes | Yes |
 | Sauces/file_00000000d608820b9171b40d04e96ff0.png | Kissan Fresh Tomato Ketchup | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_00000000d608820b9171b40d04e96ff1.png | Exact copy of file_00000000d608820b9171b40d04e96ff0.png, not used | - | Yes | No |
 | Sauces/file_000000002734820bb24e3a5e69d50c3a.png | Del Monte Tomato Ketchup, Classic Blend | sauces-juices-syrups | Yes | Yes |
@@ -176,7 +176,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Sauces/file_00000000c57c820b94eed6894c11f7ae.png | Mala's Rose Syrup | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_00000000cf8882118a15385e49ce9901.png | Ajmera Rose Sharbat | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_0000000062088211a1e04f15b76d2d06.png | Kissan Mixed Fruit Jam | sauces-juices-syrups | Yes | Yes |
-| Sauces/file_00000000d1d0820bac93d6202a8099eb.png | Extra photo of kissan-mixed-fruit-jam (Kissan Mixed Fruit Jam, second jar) | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000d1d0820bac93d6202a8099eb.png | Kissan Mixed Fruit Jam, second jar (own product card) | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_00000000df9482119975118ea0ef138f.png | Senthil Mixed Fruit Jam | sauces-juices-syrups | Yes | Yes |
 | Spices/IMG_1999.PNG | Everest Jaljira Powder | spices | Yes | Yes |
 | Spices/file_00000000ad048211ad129ea6ab5a5146.png | Shri Surya Premium Makhana | spices | Yes | Yes |
@@ -194,18 +194,18 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Spices/file_00000000a6948211a24c54a434ceaaa3.png | Bush Permicol Apple Green Food Colour Powder | spices | Yes | Yes |
 | Spices/file_00000000f4f882089aeba90dcba466d0.png | Bush Permicol Orange Red Food Colour Powder | spices | Yes | Yes |
 | Spices/IMG_1995.PNG | Gold Camel Lemon Yellow Food Colour | spices | Yes | Yes |
-| Spices/IMG_2002.PNG | Extra photo of gold-camel-lemon-yellow-food-colour (Gold Camel Lemon Yellow, box) | spices | Yes | Yes |
-| Spices/IMG_2019.PNG | Extra photo of gold-camel-lemon-yellow-food-colour (Gold Camel Lemon Yellow, jar) | spices | Yes | Yes |
+| Spices/IMG_2002.PNG | Gold Camel Lemon Yellow, box (own product card) | spices | Yes | Yes |
+| Spices/IMG_2019.PNG | Gold Camel Lemon Yellow, jar (own product card) | spices | Yes | Yes |
 | Spices/IMG_1994.PNG | Gold Camel Apple Green Food Colour | spices | Yes | Yes |
-| Spices/IMG_2022.PNG | Extra photo of gold-camel-apple-green-food-colour (Gold Camel Apple Green, box) | spices | Yes | Yes |
-| Spices/IMG_2003.PNG | Extra photo of gold-camel-apple-green-food-colour (Gold Camel Apple Green, jar) | spices | Yes | Yes |
+| Spices/IMG_2022.PNG | Gold Camel Apple Green, box (own product card) | spices | Yes | Yes |
+| Spices/IMG_2003.PNG | Gold Camel Apple Green, jar (own product card) | spices | Yes | Yes |
 | Spices/IMG_1996.PNG | Gold Camel Orange Red Food Colour | spices | Yes | Yes |
-| Spices/IMG_2021.PNG | Extra photo of gold-camel-orange-red-food-colour (Gold Camel Orange Red, box) | spices | Yes | Yes |
-| Spices/IMG_2020.PNG | Extra photo of gold-camel-orange-red-food-colour (Gold Camel Orange Red, jar) | spices | Yes | Yes |
+| Spices/IMG_2021.PNG | Gold Camel Orange Red, box (own product card) | spices | Yes | Yes |
+| Spices/IMG_2020.PNG | Gold Camel Orange Red, jar (own product card) | spices | Yes | Yes |
 | Spices/IMG_1997.PNG | Gold Camel Kesari Colour | spices | Yes | Yes |
-| Spices/IMG_2001.PNG | Extra photo of gold-camel-kesari-colour (Gold Camel Kesari Colour, box) | spices | Yes | Yes |
+| Spices/IMG_2001.PNG | Gold Camel Kesari Colour, box (own product card) | spices | Yes | Yes |
 
 ## Notes
-- 2026-12-12: 99 more photos, 84 more products (167 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies and are not used. Several photos are extra views of one product (shown in the product details).
+- 2026-12-12: 99 more photos, 96 more products (179 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies and are not used.
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
