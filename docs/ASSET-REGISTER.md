@@ -106,7 +106,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Original file | Product on website | Category | Reviewed | Implemented |
 |---|---|---|---|---|
 | Beverages & Oils/IMG_1977.PNG | Del Monte Olive Pomace Oil | beverages-oils | Yes | Yes |
-| Beverages & Oils/1991.PNG | Exact copy of IMG_1977.PNG, shown as its own 'Pack 2' card (client request) | - | Yes | Yes |
+| Beverages & Oils/1991.PNG | Exact copy of IMG_1977.PNG, shown as its own '(Small)' card, the original is '(Large)' (client request) | - | Yes | Yes |
 | Beverages & Oils/IMG_2032.PNG | Del Monte Classic Olive Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1983.PNG | Hamdard Olive Pomace Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1982.PNG | Sadhimar's Mustard Oil | beverages-oils | Yes | Yes |
@@ -114,7 +114,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Beverages & Oils/IMG_1984.PNG | Bero's Groundnut Oil, Filtered Salad Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1978.PNG | Bero's Synthetic Vinegar | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1986.PNG | Bero's Synthetic Vinegar, smaller bottle (own product card) | beverages-oils | Yes | Yes |
-| Beverages & Oils/IMG_1990.PNG | Exact copy of IMG_1978.PNG, shown as its own 'Pack 2' card (client request) | - | Yes | Yes |
+| Beverages & Oils/IMG_1990.PNG | Exact copy of IMG_1978.PNG, shown as its own '(Small)' card, the original is '(Large)' (client request) | - | Yes | Yes |
 | Beverages & Oils/IMG_1988.PNG | Aroma Jazz Apple Cider Vinegar | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1985.PNG | Bero's Synthetic Rose Water | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1979.PNG | Marthandam Co-operative Multi Floral Honey | beverages-oils | Yes | Yes |
@@ -162,7 +162,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Rice & Flour/IMG_1838.PNG | Akshita Basmati Rice | rice-flour | Yes | Yes |
 | Rice & Flour/IMG_1843.PNG | Akshita Basmati Rice, second bag (own product card) | rice-flour | Yes | Yes |
 | Sauces/file_00000000d608820b9171b40d04e96ff0.png | Kissan Fresh Tomato Ketchup | sauces-juices-syrups | Yes | Yes |
-| Sauces/file_00000000d608820b9171b40d04e96ff1.png | Exact copy of file_00000000d608820b9171b40d04e96ff0.png, shown as its own 'Pack 2' card (client request) | - | Yes | Yes |
+| Sauces/file_00000000d608820b9171b40d04e96ff1.png | Exact copy of file_00000000d608820b9171b40d04e96ff0.png, shown as its own '(Small)' card, the original is '(Large)' (client request) | - | Yes | Yes |
 | Sauces/file_000000002734820bb24e3a5e69d50c3a.png | Del Monte Tomato Ketchup, Classic Blend | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_00000000de34820b9e4192288d234a63.png | Habit Barbecue Sauce | sauces-juices-syrups | Yes | Yes |
 | Sauces/file_000000003958820ba93f1b5eb215978e.png | Bakers Red Chilli Sauce | sauces-juices-syrups | Yes | Yes |
@@ -206,6 +206,6 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Spices/IMG_2001.PNG | Gold Camel Kesari Colour, box (own product card) | spices | Yes | Yes |
 
 ## Notes
-- 2026-12-12: 99 more photos, 99 more products (182 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each is shown as its own 'Pack 2' card.
+- 2026-12-12: 99 more photos, 99 more products (182 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
