@@ -1,7 +1,7 @@
 import { business } from '../data/business'
 
 // The one place to change the number. Digits only, starting with country code 91.
-const number = '918838358916'
+const number = '919344617003'
 
 export const generalMessage = `Hello ${business.name}! 👋
 
