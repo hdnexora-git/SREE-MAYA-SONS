@@ -118,7 +118,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Beverages & Oils/IMG_1988.PNG | Aroma Jazz Apple Cider Vinegar | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1985.PNG | Bero's Synthetic Rose Water | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1979.PNG | Marthandam Co-operative Multi Floral Honey | beverages-oils | Yes | Yes |
-| Beverages & Oils/IMG_1980.PNG | Marthandam honey, box (own product card) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1980.PNG | Removed by client (Marthandam Bee-Keepers Multi Floral Honey, Box) | - | Yes | No |
 | Beverages & Oils/IMG_1981.PNG | Habit Black Olives, Sliced | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_2016.PNG | Habit Green Olives, Sliced | beverages-oils | Yes | Yes |
 | Chocolate/IMG_1971.PNG | Morde Dark Compound Bar (CO D15) | chocolate | Yes | Yes |
@@ -214,6 +214,6 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Beverages & Oils/marthandam-honey-500g.jpg | Marthandam Co-operative Honey (500 g) | beverages-oils | Yes | Yes |
 
 ## Notes
-- 2026-12-12: 99 more photos, 99 more products (182 in all). Then 3 more photos sent separately (185 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
+- 2026-12-12: 99 more photos, 99 more products (182 in all). Then 3 more photos sent separately (185 in all). The Marthandam honey box (IMG_1980) was then removed by the client (184 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.

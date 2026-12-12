@@ -181,7 +181,6 @@ export const products: Product[] = [
   { slug: 'aroma-jazz-apple-cider-vinegar', name: "Aroma Jazz Apple Cider Vinegar", group: 'beverages-oils', image: 'aroma-jazz-apple-cider-vinegar' },
   { slug: 'beros-synthetic-rose-water', name: "Bero's Synthetic Rose Water", group: 'beverages-oils', image: 'beros-synthetic-rose-water' },
   { slug: 'marthandam-multi-floral-honey', name: "Marthandam Co-operative Multi Floral Honey", group: 'beverages-oils', image: 'marthandam-multi-floral-honey', netQuantity: '1 kg' },
-  { slug: 'marthandam-multi-floral-honey-2', name: "Marthandam Bee-Keepers Multi Floral Honey, Box", group: 'beverages-oils', image: 'marthandam-multi-floral-honey-2' },
   { slug: 'marthandam-honey-500g', name: "Marthandam Co-operative Honey", group: 'beverages-oils', image: 'marthandam-honey-500g', netQuantity: '500 g' },
   { slug: 'habit-black-olives-sliced', name: "Habit Black Olives, Sliced", group: 'beverages-oils', image: 'habit-black-olives-sliced', netQuantity: '450 g' },
   { slug: 'habit-green-olives-sliced', name: "Habit Green Olives, Sliced", group: 'beverages-oils', image: 'habit-green-olives-sliced' },
