@@ -205,7 +205,15 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Spices/IMG_1997.PNG | Gold Camel Kesari Colour | spices | Yes | Yes |
 | Spices/IMG_2001.PNG | Gold Camel Kesari Colour, box (own product card) | spices | Yes | Yes |
 
+## Added 2026-12-12 (sent separately, after NEW PRODUCTS)
+
+| Original file | Product on website | Category | Reviewed | Implemented |
+|---|---|---|---|---|
+| Eagle Brand/eagle-brand-cashews-orange-pack-2.png | Eagle Brand Cashews, Orange Pack 2 | eagle-brand | Yes | Yes |
+| Spices/knorr-vegetable-base-soup-powder.jpg | Knorr Vegetable Base Soup Powder (500 g) | spices | Yes | Yes |
+| Beverages & Oils/marthandam-honey-500g.jpg | Marthandam Co-operative Honey (500 g) | beverages-oils | Yes | Yes |
+
 ## Notes
-- 2026-12-12: 99 more photos, 99 more products (182 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
+- 2026-12-12: 99 more photos, 99 more products (182 in all). Then 3 more photos sent separately (185 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
