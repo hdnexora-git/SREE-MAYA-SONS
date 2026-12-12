@@ -35,7 +35,7 @@ export const pages: Record<string, PageMeta> = {
   },
   '/rice/': {
     title: 'Basmati Rice in Coimbatore, Wholesale & Retail | Sree Maya & Sons',
-    description: 'India Gate basmati rice in several varieties at Sree Maya & Sons, Coimbatore. Wholesale and retail enquiries for homes, hotels and restaurants.',
+    description: 'India Gate, Unity and Akshita basmati rice, retail packs and 20 kg bags, at Sree Maya & Sons, Coimbatore. Wholesale and retail enquiries for homes, hotels and restaurants.',
   },
   '/eagle-brand/': {
     title: 'Eagle Brand Corn Starch & Corn Flour | Sree Maya & Sons, Coimbatore',

@@ -8,13 +8,14 @@
 - Stage 7: interactions and responsive fixes built; tested in Chrome and Edge at 7 screen sizes, 320-1920 px. Awaiting approval. Not tested: Safari, Firefox, real phones.
 - Stage 8: SEO built (page titles, descriptions, full HTML for each page, robots.txt). Sitemap and canonical links wait for the domain.
 - 2026-12-04: 83 products from uploads/ added (CEC vanilla back-of-pack photo removed by client). Products page has 7 category buttons (Nuts & Dates, Saffron, Spices, Sauces Juices & Syrups, Creams, Rice & Flour, Eagle Brand) that work with search and sort. Menu, footer, homepage and the 4 old category pages are unchanged in design; the old pages now list the matching products. Tested in Chrome and Edge.
+- 2026-12-12: 84 products from uploads/NEW PRODUCTS added (167 in all); photos moved into the category folders. Products page now has 9 category buttons (new: Beverages & Oils, Chocolate). Rice page also lists the new rice products. To confirm with client: what the seeds in the Eagle Brand pack are (IMG_1923, listed as "Eagle Brand Seeds") and the grade/size of the 3 Eagle Brand cashew packs (listed by pack colour).
 - Deployed once to Vercel (sree-maya-sons-rho.vercel.app) before the 82 products were added.
 - Stages 9-10: not finished.
 
 ## Client decisions
 - Keep all brands: client confirmed they sell them and may use the photos.
 - Eagle Brand Corn Starch goes in Eagle Brand (client choice).
-- 7 categories on the Products page only; menu, footer and homepage keep the old 4 (client choice).
+- 9 categories on the Products page only (Beverages & Oils and Chocolate added 2026-12-12); menu, footer and homepage keep the old 4 (client choice).
 - Sauces: client supplied the Ching's Dark Soy Sauce photo; used for the product and the category card.
 
 ## Pending

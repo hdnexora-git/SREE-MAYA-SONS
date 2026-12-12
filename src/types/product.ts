@@ -4,7 +4,7 @@ import type { ProductGroupSlug } from './category'
 export interface Product {
   slug: string
   name: string
-  /** One of the 7 product categories on the Products page. */
+  /** One of the 9 product categories on the Products page. */
   group: ProductGroupSlug
   /** File name in public/images/products, without the size and extension. */
   image: string

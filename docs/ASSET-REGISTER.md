@@ -1,7 +1,7 @@
 # Asset Register
 
 Originals are in `uploads/<category folder>/`. Website copies are in `public/images/products/` (400 px and 900 px WebP).
-Each product's category follows the folder the client put the photo in. The `Sauces` folder is the "Sauces, Juices & Syrups" category.
+Each product's category follows the folder the client put the photo in. The `Sauces` folder is the "Sauces, Juices & Syrups" category. `Beverages & Oils` and `Chocolate` are their own categories.
 
 | Original file | Product on website | Category | Reviewed | Implemented |
 |---|---|---|---|---|
@@ -101,6 +101,111 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Rice & Flour/rice-range-group.png | India Gate rice group photo: homepage 'Explore Our Product Collection', Rice category card | rice-flour | Yes | Yes |
 | Eagle Brand/eagle-brand-range-group.png | Eagle Brand group photo: homepage 'Explore Our Product Collection', Eagle Brand category card | eagle-brand | Yes | Yes |
 
+## Added 2026-12-12 (from uploads/NEW PRODUCTS, merged into the category folders)
+
+| Original file | Product on website | Category | Reviewed | Implemented |
+|---|---|---|---|---|
+| Beverages & Oils/IMG_1977.PNG | Del Monte Olive Pomace Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/1991.PNG | Exact copy of IMG_1977.PNG, not used | - | Yes | No |
+| Beverages & Oils/IMG_2032.PNG | Del Monte Classic Olive Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1983.PNG | Hamdard Olive Pomace Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1982.PNG | Sadhimar's Mustard Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1987.PNG | Bero's Filtered Mustard Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1984.PNG | Bero's Groundnut Oil, Filtered Salad Oil | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1978.PNG | Bero's Synthetic Vinegar | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1986.PNG | Extra photo of beros-synthetic-vinegar (Bero's Synthetic Vinegar, smaller bottle) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1990.PNG | Exact copy of IMG_1978.PNG, not used | - | Yes | No |
+| Beverages & Oils/IMG_1988.PNG | Aroma Jazz Apple Cider Vinegar | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1985.PNG | Bero's Synthetic Rose Water | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1979.PNG | Marthandam Co-operative Multi Floral Honey | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1980.PNG | Extra photo of marthandam-multi-floral-honey (Marthandam honey, box) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1981.PNG | Habit Black Olives, Sliced | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_2016.PNG | Habit Green Olives, Sliced | beverages-oils | Yes | Yes |
+| Chocolate/IMG_1971.PNG | Morde Dark Compound Bar (CO D15) | chocolate | Yes | Yes |
+| Chocolate/IMG_1972.PNG | Morde Milk Compound Bar (CO M21) | chocolate | Yes | Yes |
+| Chocolate/IMG_1973.PNG | Morde White Compound Bar (CO W33) | chocolate | Yes | Yes |
+| Creams/IMG_1967.PNG | Dr. Oetker FunFoods Professional Veg Mayonnaise, Mild & Sweet | creams | Yes | Yes |
+| Creams/IMG_1968.PNG | Wingreens Farms Classic Veg Mayo | creams | Yes | Yes |
+| Creams/IMG_1969.PNG | AB Mauri Tower Rich Cake Gel | creams | Yes | Yes |
+| Creams/IMG_1970.PNG | Nestlé Milkmaid Mini, Pouch | creams | Yes | Yes |
+| Nuts & dates/IMG_1953.PNG | Saffron Home Extra Premium Dried Prunes | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1954.PNG | Saffron Home Extra Premium Dried Kiwi | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1955.PNG | Saffron Home Extra Premium Mango Toffee | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1956.PNG | Saffron Home Extra Premium Mixed Nuts, Roasted & Salted | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1957.PNG | Saffron Home Extra Premium Black Raisins, Seedless | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1958.PNG | Saffron Home Extra Premium Dried Cranberry Slices | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1959.PNG | Saffron Home Extra Premium Cashew, Roasted & Salted | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1960.PNG | Saffron Home Superior Black Raisins, With Seed | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1963.PNG | Saffron Home Extra Premium Dried Blueberry | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1964.PNG | Saffron Home Superior Pistachios, Roasted & Salted | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1961.PNG | Tim Tim Walnuts, Extra Light Quarters | nuts-dates | Yes | Yes |
+| Nuts & dates/IMG_1962.PNG | Tim Tim Walnuts, Extra Light Brokens | nuts-dates | Yes | Yes |
+| Eagle Brand/IMG_1711.PNG | Eagle Brand Corn Starch, 1 kg Pack | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1703.PNG | Eagle Brand Cashews, Pink Pack | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1704.PNG | Eagle Brand Cashews, Orange Pack | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1712.PNG | Eagle Brand Cashews, Blue Pack | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1705.PNG | Eagle Brand Almonds | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1993.PNG | Eagle Brand Pistachio Kernels | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1706.PNG | Eagle Brand Black Raisins | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1719.PNG | Eagle Brand Golden Raisins | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1717.PNG | Eagle Brand Dried Figs (Anjeer) | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1923.PNG | Eagle Brand Seeds | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1924.PNG | Eagle Brand White Chocolate Chips | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1925.PNG | Eagle Brand Dark Chocolate Chips | eagle-brand | Yes | Yes |
+| Rice & Flour/IMG_1839.PNG | Extra photo of india-gate-dubar-basmati-rice (India Gate Dubar Basmati Rice, bag) | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1842.PNG | India Gate Feast Rozzana Basmati Rice, 20 kg Bag | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1841.PNG | India Gate Super Basmati Rice, 22 kg Bag | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1856.PNG | India Gate Dubar Basmati Rice, 20 kg Bag | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1840.PNG | India Gate Tibar Basmati Rice, 20 kg Bag | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1844.PNG | India Gate Jeera Rice | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1837.PNG | Unity Biryani Basmati Rice | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1838.PNG | Akshita Basmati Rice | rice-flour | Yes | Yes |
+| Rice & Flour/IMG_1843.PNG | Extra photo of akshita-basmati-rice (Akshita Basmati Rice, second bag) | rice-flour | Yes | Yes |
+| Sauces/file_00000000d608820b9171b40d04e96ff0.png | Kissan Fresh Tomato Ketchup | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000d608820b9171b40d04e96ff1.png | Exact copy of file_00000000d608820b9171b40d04e96ff0.png, not used | - | Yes | No |
+| Sauces/file_000000002734820bb24e3a5e69d50c3a.png | Del Monte Tomato Ketchup, Classic Blend | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000de34820b9e4192288d234a63.png | Habit Barbecue Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_000000003958820ba93f1b5eb215978e.png | Bakers Red Chilli Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000cb58820bbaa9a77659189d37 - Copy.png | Bakers Soy Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000e298820bab3304e257c4edb3.png | Indian Chef Green Chilli Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_0000000072c88207bd3d97d4f6b9ed3b.png | Sapa Mexican Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_000000009c188211a693005fd72e382d.png | Sapa Peri Peri Sauce | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000272c8211b27867a6810a1152.png | Dr. Oetker Professional Chocolate Flavoured Syrup | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_000000001228820b84f5f68e92d63bc9.png | Mala's Litchi Crush | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_0000000077a4820bad25f551d80ba5bb.png | Mala's Orange Crush | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000c57c820b94eed6894c11f7ae.png | Mala's Rose Syrup | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000cf8882118a15385e49ce9901.png | Ajmera Rose Sharbat | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_0000000062088211a1e04f15b76d2d06.png | Kissan Mixed Fruit Jam | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000d1d0820bac93d6202a8099eb.png | Extra photo of kissan-mixed-fruit-jam (Kissan Mixed Fruit Jam, second jar) | sauces-juices-syrups | Yes | Yes |
+| Sauces/file_00000000df9482119975118ea0ef138f.png | Senthil Mixed Fruit Jam | sauces-juices-syrups | Yes | Yes |
+| Spices/IMG_1999.PNG | Everest Jaljira Powder | spices | Yes | Yes |
+| Spices/file_00000000ad048211ad129ea6ab5a5146.png | Shri Surya Premium Makhana | spices | Yes | Yes |
+| Spices/file_0000000077f082088c71494ba36039a5.png | Shiv Sai Bhog Makhana | spices | Yes | Yes |
+| Spices/file_00000000ec6082089b9be906c46af412.png | Nandni Gold Makhana | spices | Yes | Yes |
+| Spices/file_000000007bf88211af1bddeb08bd9148.png | Shri Ganesh Khaman Mix | spices | Yes | Yes |
+| Spices/IMG_2017.PNG | Priya Instant Palada Mix | spices | Yes | Yes |
+| Spices/IMG_2030.PNG | Knorr Thick Tomato Soup Powder | spices | Yes | Yes |
+| Spices/file_00000000e758821181ac2c286150660d.png | Roble Zayco Unfried Snack Pellets | spices | Yes | Yes |
+| Spices/file_0000000027c482119c979fc004ec8e3e.png | Bush Pineapple Flavour | spices | Yes | Yes |
+| Spices/file_000000003af88208bdf549258bc9bb39.png | Bush Vanilla Flavour | spices | Yes | Yes |
+| Spices/file_0000000030848211a5322248ae7ab709.png | Bush Rose White Flavour | spices | Yes | Yes |
+| Spices/file_000000002e008211bb0cd294ddf81616.png | Bush Biryani Flavour | spices | Yes | Yes |
+| Spices/IMG-2032.jpeg | Bush Permicol Lemon Yellow Food Colour Powder | spices | Yes | Yes |
+| Spices/file_00000000a6948211a24c54a434ceaaa3.png | Bush Permicol Apple Green Food Colour Powder | spices | Yes | Yes |
+| Spices/file_00000000f4f882089aeba90dcba466d0.png | Bush Permicol Orange Red Food Colour Powder | spices | Yes | Yes |
+| Spices/IMG_1995.PNG | Gold Camel Lemon Yellow Food Colour | spices | Yes | Yes |
+| Spices/IMG_2002.PNG | Extra photo of gold-camel-lemon-yellow-food-colour (Gold Camel Lemon Yellow, box) | spices | Yes | Yes |
+| Spices/IMG_2019.PNG | Extra photo of gold-camel-lemon-yellow-food-colour (Gold Camel Lemon Yellow, jar) | spices | Yes | Yes |
+| Spices/IMG_1994.PNG | Gold Camel Apple Green Food Colour | spices | Yes | Yes |
+| Spices/IMG_2022.PNG | Extra photo of gold-camel-apple-green-food-colour (Gold Camel Apple Green, box) | spices | Yes | Yes |
+| Spices/IMG_2003.PNG | Extra photo of gold-camel-apple-green-food-colour (Gold Camel Apple Green, jar) | spices | Yes | Yes |
+| Spices/IMG_1996.PNG | Gold Camel Orange Red Food Colour | spices | Yes | Yes |
+| Spices/IMG_2021.PNG | Extra photo of gold-camel-orange-red-food-colour (Gold Camel Orange Red, box) | spices | Yes | Yes |
+| Spices/IMG_2020.PNG | Extra photo of gold-camel-orange-red-food-colour (Gold Camel Orange Red, jar) | spices | Yes | Yes |
+| Spices/IMG_1997.PNG | Gold Camel Kesari Colour | spices | Yes | Yes |
+| Spices/IMG_2001.PNG | Extra photo of gold-camel-kesari-colour (Gold Camel Kesari Colour, box) | spices | Yes | Yes |
+
 ## Notes
+- 2026-12-12: 99 more photos, 84 more products (167 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies and are not used. Several photos are extra views of one product (shown in the product details).
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
