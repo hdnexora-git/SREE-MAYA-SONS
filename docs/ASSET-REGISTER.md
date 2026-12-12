@@ -142,7 +142,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Nuts & dates/IMG_1962.PNG | Tim Tim Walnuts, Extra Light Brokens | nuts-dates | Yes | Yes |
 | Eagle Brand/IMG_1711.PNG | Eagle Brand Corn Starch, 1 kg Pack | eagle-brand | Yes | Yes |
 | Eagle Brand/IMG_1703.PNG | Eagle Brand Cashews, Pink Pack | eagle-brand | Yes | Yes |
-| Eagle Brand/IMG_1704.PNG | Eagle Brand Cashews, Orange Pack | eagle-brand | Yes | Yes |
+| Eagle Brand/IMG_1704.PNG | Removed by client (Eagle Brand Cashews, Orange Pack, first photo) | - | Yes | No |
 | Eagle Brand/IMG_1712.PNG | Eagle Brand Cashews, Blue Pack | eagle-brand | Yes | Yes |
 | Eagle Brand/IMG_1705.PNG | Eagle Brand Almonds | eagle-brand | Yes | Yes |
 | Eagle Brand/IMG_1993.PNG | Eagle Brand Pistachio Kernels | eagle-brand | Yes | Yes |
@@ -209,11 +209,11 @@ Each product's category follows the folder the client put the photo in. The `Sau
 
 | Original file | Product on website | Category | Reviewed | Implemented |
 |---|---|---|---|---|
-| Eagle Brand/eagle-brand-cashews-orange-pack-2.png | Eagle Brand Cashews, Orange Pack 2 | eagle-brand | Yes | Yes |
+| Eagle Brand/eagle-brand-cashews-orange-pack-2.png | Eagle Brand Cashews, Orange Pack (replaces IMG_1704) | eagle-brand | Yes | Yes |
 | Spices/knorr-vegetable-base-soup-powder.jpg | Knorr Vegetable Base Soup Powder (500 g) | spices | Yes | Yes |
 | Beverages & Oils/marthandam-honey-500g.jpg | Marthandam Co-operative Honey (500 g) | beverages-oils | Yes | Yes |
 
 ## Notes
-- 2026-12-12: 99 more photos, 99 more products (182 in all). Then 3 more photos sent separately (185 in all). The Marthandam honey box (IMG_1980) was then removed by the client (184 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
+- 2026-12-12: 99 more photos, 99 more products (182 in all). Then 3 more photos sent separately (185 in all). The Marthandam honey box (IMG_1980) was then removed by the client (184 in all). The first Orange Pack cashew photo (IMG_1704) was then removed by the client and the second one renamed to Orange Pack (183 in all). New folders Beverages & Oils and Chocolate. Three new photos are exact copies; at the client's request each pair is shown as '(Large)' and '(Small)' cards.
 - 86 photos, 83 products. The back-of-pack vanilla photo was removed at the client's request. Two photos are exact copies ("- Copy" files) and are not used.
 - Optional: wide hero photo, business photos.
