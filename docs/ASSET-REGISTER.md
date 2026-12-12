@@ -113,7 +113,7 @@ Each product's category follows the folder the client put the photo in. The `Sau
 | Beverages & Oils/IMG_1987.PNG | Bero's Filtered Mustard Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1984.PNG | Bero's Groundnut Oil, Filtered Salad Oil | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1978.PNG | Bero's Synthetic Vinegar | beverages-oils | Yes | Yes |
-| Beverages & Oils/IMG_1986.PNG | Bero's Synthetic Vinegar, smaller bottle (own product card) | beverages-oils | Yes | Yes |
+| Beverages & Oils/IMG_1986.PNG | Bero's Synthetic Vinegar (Medium) (own product card) | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1990.PNG | Exact copy of IMG_1978.PNG, shown as its own '(Small)' card, the original is '(Large)' (client request) | - | Yes | Yes |
 | Beverages & Oils/IMG_1988.PNG | Aroma Jazz Apple Cider Vinegar | beverages-oils | Yes | Yes |
 | Beverages & Oils/IMG_1985.PNG | Bero's Synthetic Rose Water | beverages-oils | Yes | Yes |

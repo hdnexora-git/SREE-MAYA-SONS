@@ -175,7 +175,7 @@ export const products: Product[] = [
   { slug: 'beros-groundnut-filtered-salad-oil', name: "Bero's Groundnut Oil, Filtered Salad Oil", group: 'beverages-oils', image: 'beros-groundnut-filtered-salad-oil' },
   { slug: 'beros-synthetic-vinegar', name: "Bero's Synthetic Vinegar (Large)", group: 'beverages-oils', image: 'beros-synthetic-vinegar' },
   { slug: 'beros-synthetic-vinegar-3', name: "Bero's Synthetic Vinegar (Small)", group: 'beverages-oils', image: 'beros-synthetic-vinegar-3' },
-  { slug: 'beros-synthetic-vinegar-2', name: "Bero's Synthetic Vinegar, Small Bottle", group: 'beverages-oils', image: 'beros-synthetic-vinegar-2' },
+  { slug: 'beros-synthetic-vinegar-2', name: "Bero's Synthetic Vinegar (Medium)", group: 'beverages-oils', image: 'beros-synthetic-vinegar-2' },
   { slug: 'aroma-jazz-apple-cider-vinegar', name: "Aroma Jazz Apple Cider Vinegar", group: 'beverages-oils', image: 'aroma-jazz-apple-cider-vinegar' },
   { slug: 'beros-synthetic-rose-water', name: "Bero's Synthetic Rose Water", group: 'beverages-oils', image: 'beros-synthetic-rose-water' },
   { slug: 'marthandam-multi-floral-honey', name: "Marthandam Co-operative Multi Floral Honey", group: 'beverages-oils', image: 'marthandam-multi-floral-honey', netQuantity: '1 kg' },
